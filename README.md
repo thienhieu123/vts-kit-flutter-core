@@ -15,7 +15,7 @@ Requirement
 -------
 
 * Dart SDK >= 2.12.0
-* Flutter >= 2.1
+* Flutter >= 3.35.7
 * IDE: Android Studio or Visual Code
   
   Knowledge:
@@ -31,8 +31,8 @@ Quick start
 ```yaml
  flutter_core:
    git:
-     url: https://github.com/vts-contributor/vts-kit-flutter-core.git
-     ref: develop
+     url: https://github.com/thienhieu123/vts-kit-flutter-core.git
+     ref: develop/upgrade
 ```
 
 * Run pub get in project
